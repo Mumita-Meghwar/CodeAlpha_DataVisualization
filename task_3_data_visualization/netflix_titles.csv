@@ -1,0 +1,11 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s1,Movie,Inception,Christopher Nolan,Leonardo DiCaprio,United States,September 1, 2010,2010,PG-13,148 min,Action & Adventure,Sci-fi thriller
+s2,Movie,3 Idiots,Rajkumar Hirani,Aamir Khan,India,December 23, 2009,2009,PG,170 min,Comedies,Comedy-drama about engineering students
+s3,TV Show,Stranger Things,The Duffer Brothers,Millie Bobby Brown,United States,July 15, 2016,2016,TV-14,3 Seasons,Sci-Fi & Fantasy,Mystery horror series
+s4,Movie,The Godfather,Francis Ford Coppola,Marlon Brando,United States,March 24, 1972,1972,R,175 min,Dramas,Crime mafia classic
+s5,TV Show,Sacred Games,Vikramaditya Motwane,Nawazuddin Siddiqui,India,July 6, 2018,2018,TV-MA,2 Seasons,Thrillers,Crime thriller series
+s6,Movie,The Social Network,David Fincher,Jesse Eisenberg,United States,October 1, 2010,2010,PG-13,120 min,Dramas,Biographical drama
+s7,Movie,Parasite,Bong Joon-ho,Song Kang-ho,South Korea,May 30, 2019,2019,R,132 min,Thrillers,Dark comedy thriller
+s8,TV Show,Money Heist,Álex Pina,Úrsula Corberó,Spain,May 2, 2017,2017,TV-MA,4 Seasons,Crime TV Shows,Heist crime drama
+s9,Movie,The Lion King,Roger Allers,Matthew Broderick,United States,June 15, 1994,1994,G,88 min,Children & Family Movies,Animated musical adventure
+s10,Movie,Dangal,Nitesh Tiwari,Aamir Khan,India,December 21, 2016,2016,PG,161 min,Dramas,Sports biopic
